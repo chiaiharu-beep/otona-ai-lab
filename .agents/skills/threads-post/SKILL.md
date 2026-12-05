@@ -33,9 +33,11 @@ description: "Threadsの投稿企画、投稿文作成、書き直し、過去�
 - [`rules/feedback-log.md`](../../../rules/feedback-log.md)
 - [`posts/post-ideas.md`](../../../posts/post-ideas.md)
 - [`posts/post-history.md`](../../../posts/post-history.md)
-- [`posts/`](../../../posts/)
+- [`posts/post-examples.md`](../../../posts/post-examples.md)
+- [`posts/post-templates.md`](../../../posts/post-templates.md)
+- [`posts/successful-posts.md`](../../../posts/successful-posts.md)
 
-最後の `posts/` は投稿見本がある場合のみ参照する。書き直しでは、必要に応じて修正記録を確認する。作業に必要な資料が未整備なら、その旨を報告する。
+必要に応じて投稿見本から口調や改行を参考にし、投稿目的に合うテンプレートを選ぶ。見本の採用・公開状況を確認し、丸ごとの使い回しを避ける。反応の良かった投稿記録は、実測データがある場合のみ分析に使う。書き直しでは、必要に応じて修正記録を確認する。作業に必要な資料が未整備なら、その旨を報告する。
 
 ## 作業手順
 
