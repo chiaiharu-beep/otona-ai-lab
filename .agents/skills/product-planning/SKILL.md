@@ -1,0 +1,59 @@
+---
+name: product-planning
+description: "無料note、有料note、プロンプト集、AI体験ワークブックなどの商品を企画する場合に使用する。"
+---
+
+# 商品企画
+
+## 目的
+
+Androidスマホで小さな成功体験を得られる商品案と、制作前に需要を確かめる方法を提案する。
+
+## 入力情報
+
+- 商品テーマ、または扱いたい読者の悩み・興味
+- 希望する商品形式、価格帯、取り入れたい本人の体験（任意）
+
+## 参照ファイル
+
+以下はリポジトリルートからのパス。
+
+- [`AGENTS.md`](../../../AGENTS.md)
+- [`agents/product-planner.md`](../../../agents/product-planner.md)
+- [`agents/reader-reviewer.md`](../../../agents/reader-reviewer.md)
+- [`research/product-research.md`](../../../research/product-research.md)
+- [`research/market-gap.md`](../../../research/market-gap.md)
+- [`knowledge/concept.md`](../../../knowledge/concept.md)
+- [`knowledge/persona.md`](../../../knowledge/persona.md)
+- [`knowledge/customer-needs.md`](../../../knowledge/customer-needs.md)
+- [`knowledge/brand-promise.md`](../../../knowledge/brand-promise.md)
+- [`knowledge/personal-story.md`](../../../knowledge/personal-story.md)
+- [`knowledge/ai-projects.md`](../../../knowledge/ai-projects.md)
+- [`knowledge/lessons-learned.md`](../../../knowledge/lessons-learned.md)
+- [`products/`](../../../products/)
+- [`rules/README.md`](../../../rules/README.md)
+
+既存の企画は `products/` にある場合に参照する。作業に必要な資料が未整備なら、その旨を報告する。
+
+## 作業手順
+
+1. 読者の悩みや興味を一つ選び、利用前の状態と利用後に目指す状態を決める。
+2. 提供内容を必要最小限に絞り、商品名、構成、仮価格、特典、差別化を考える。
+3. Androidスマホの初心者が実践できるかを確かめ、読者目線担当の指示に沿って見直す。
+4. 制作前に需要を検証する方法を提案する。
+
+## 出力形式
+
+- 商品名候補
+- 対象読者
+- 解決する悩み
+- 商品利用後に目指す状態
+- 商品の構成
+- 仮価格
+- 特典
+- 他の商品との差別化
+- 需要の検証方法
+
+## 注意事項
+
+本人が承認するまでは企画案までとし、商品の公開は本人が行う。需要や売上は保証しない。実績は本人が提供した範囲で記載し、一つの目的に必要な内容に絞る。
