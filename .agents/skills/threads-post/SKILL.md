@@ -11,7 +11,7 @@ description: "Threadsの投稿企画、投稿文作成、書き直し、過去�
 
 ## 入力情報
 
-- 投稿テーマ
+- 投稿テーマまたは管理ID（任意）
 - 投稿目的、本人の体験、希望する投稿数（任意）
 - 書き直しや横展開の場合は、対象の投稿文または履歴
 
@@ -21,6 +21,7 @@ description: "Threadsの投稿企画、投稿文作成、書き直し、過去�
 
 - [`AGENTS.md`](../../../AGENTS.md)
 - [`knowledge/concept.md`](../../../knowledge/concept.md)
+- [`knowledge/content-pillars.md`](../../../knowledge/content-pillars.md)
 - [`knowledge/persona.md`](../../../knowledge/persona.md)
 - [`knowledge/customer-needs.md`](../../../knowledge/customer-needs.md)
 - [`knowledge/personal-story.md`](../../../knowledge/personal-story.md)
@@ -32,6 +33,7 @@ description: "Threadsの投稿企画、投稿文作成、書き直し、過去�
 - [`rules/quality-checklist.md`](../../../rules/quality-checklist.md)
 - [`rules/feedback-log.md`](../../../rules/feedback-log.md)
 - [`posts/post-ideas.md`](../../../posts/post-ideas.md)
+- [`posts/topic-map.md`](../../../posts/topic-map.md)
 - [`posts/post-history.md`](../../../posts/post-history.md)
 - [`posts/post-examples.md`](../../../posts/post-examples.md)
 - [`posts/post-templates.md`](../../../posts/post-templates.md)
@@ -41,8 +43,8 @@ description: "Threadsの投稿企画、投稿文作成、書き直し、過去�
 
 ## 作業手順
 
-1. 投稿テーマと目的を確認する。目的が未指定ならテーマに合う目的を示し、投稿数が未指定なら1案を作る。
-2. 関連するナレッジと実体験を読み、読者の興味や悩みに合う切り口と書き出しを選ぶ。
+1. 投稿テーマと目的を確認する。管理IDが指定されたら `posts/topic-map.md` の該当企画を参照する。テーマもIDも未指定なら、`knowledge/content-pillars.md` の初期投稿配分を参考に、テーママップから候補を選ぶ。目的が未指定ならテーマに合う目的を示し、投稿数が未指定なら1案を作る。
+2. 関連するナレッジと実体験を読み、読者の興味や悩みに合う切り口と書き出しを選ぶ。`posts/post-history.md` を確認し、同じ内容の繰り返しを避ける。横展開では関連する管理IDを活用し、一つの制作物を体験投稿、制作方法、実践記録、改善へ展開する。
 3. 投稿担当の指示と文体ルールに沿って、自然な50代女性の口調で書く。
 4. 読者目線担当の観点で見直し、公開前チェックリストに基づいて修正する。
 5. 本人がコピーして使える完成文を提示する。
@@ -56,4 +58,4 @@ description: "Threadsの投稿企画、投稿文作成、書き直し、過去�
 
 ## 注意事項
 
-本人の言葉を優先し、提供されていない体験は書かない。無理な販売誘導は避ける。投稿の公開は本人が行う。
+本人の言葉を優先し、提供されていない体験は書かない。未実践の内容を本人の体験として扱わない。無理な販売誘導は避ける。投稿の公開は本人が行う。
