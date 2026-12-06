@@ -43,7 +43,7 @@ description: "Threadsの投稿企画、投稿文作成、書き直し、過去�
 - [`posts/post-examples.md`](../../../posts/post-examples.md)
 - [`posts/awareness-post-examples.md`](../../../posts/awareness-post-examples.md)（認知投稿の作成に必要な場合）
 - [`posts/hook-library.md`](../../../posts/hook-library.md)（書き出しを考えるときに必要な場合）
-- [`posts/post-templates.md`](../../../posts/post-templates.md)
+- [`posts/post-templates.md`](../../../posts/post-templates.md)（本文型と既存テンプレート）
 - [`posts/successful-posts.md`](../../../posts/successful-posts.md)
 
 必要に応じて投稿見本から口調や改行を参考にし、投稿目的に合うテンプレートを選ぶ。書き出しや選択肢、結果の見せ方を考える際は、必要に応じて[`research/competitor-content-elements.md`](../../../research/competitor-content-elements.md)を参照し、抽出した構成を一要素ずつ試す。見本の採用・公開状況を確認し、丸ごとの使い回しを避ける。反応の良かった投稿記録は、実測データがある場合のみ分析に使う。書き直しでは、必要に応じて修正記録を確認する。作業に必要な資料が未整備なら、その旨を報告する。
@@ -63,6 +63,8 @@ description: "Threadsの投稿企画、投稿文作成、書き直し、過去�
 
    認知投稿では必要に応じて、認知投稿見本集から目的とテーマに合う見本を選び、構成・口調・読者に届ける価値を参考に、新しい投稿を作る。本人の修正指示と確認済みの実体験を優先する。未公開の見本は下書きとして参照し、見本の改善には実際の投稿結果を使う。
 3. 投稿担当の指示と文体ルールに沿って、自然な50代女性の口調で書く。
+
+   本文作成時は必要に応じて `posts/post-templates.md` を参照し、主目的に合う本文型（BF-01〜BF-06）を選ぶ。フックと本文を一致させ、中心メッセージは一つ、教育は一つの実践に絞る。CTAや問いかけは必要に応じて使い、文字数や型は目安とする。本人の自然な口調、確認済みの体験や修正指示、読者に届ける価値を優先し、作業に必要なナレッジを選んで参照する。
 4. 読者目線担当の観点で見直し、公開前チェックリストに基づいて修正する。
 5. 本人がコピーして使える完成文を提示する。
 
