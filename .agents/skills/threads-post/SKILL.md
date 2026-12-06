@@ -35,6 +35,7 @@ description: "Threadsの投稿企画、投稿文作成、書き直し、過去�
 - [`rules/feedback-log.md`](../../../rules/feedback-log.md)
 - [`posts/post-ideas.md`](../../../posts/post-ideas.md)
 - [`posts/topic-map.md`](../../../posts/topic-map.md)
+- [`posts/topic-clusters.md`](../../../posts/topic-clusters.md)と[`posts/publishing-sequences.md`](../../../posts/publishing-sequences.md)（シリーズ・連続投稿）
 - [`posts/post-history.md`](../../../posts/post-history.md)
 - [`posts/post-examples.md`](../../../posts/post-examples.md)
 - [`posts/post-templates.md`](../../../posts/post-templates.md)
@@ -44,8 +45,8 @@ description: "Threadsの投稿企画、投稿文作成、書き直し、過去�
 
 ## 作業手順
 
-1. 投稿テーマと目的を確認する。管理IDが指定されたら `posts/topic-map.md` の該当企画を参照する。テーマもIDも未指定なら、`knowledge/content-pillars.md` の初期投稿配分を参考に、テーママップから候補を選ぶ。目的が未指定ならテーマに合う目的を示し、投稿数が未指定なら1案を作る。
-2. 関連するナレッジと実体験を読み、読者の興味や悩みに合う切り口と書き出しを選ぶ。共感投稿やミニ診断では、必要に応じて `knowledge/customer-pain-map.md` の生活場面・悩みの仮説と関連投稿テーマIDを参照する。`posts/post-history.md` を確認し、同じ内容の繰り返しを避ける。横展開では関連する管理IDを活用し、一つの制作物を体験投稿、制作方法、実践記録、改善へ展開する。
+1. 投稿テーマと目的を確認する。管理IDが指定されたら `posts/topic-map.md` の該当企画を参照する。テーマもIDも未指定なら、`knowledge/content-pillars.md` の初期投稿配分を参考に、テーママップから候補を選ぶ。目的が未指定ならテーマに合う目的を示し、投稿数が未指定なら1案を作る。シリーズ・連続投稿では上記の2ファイルを参照し、投稿順が指定されたら該当する投稿テーマIDと顧客心理IDを確認する。
+2. 関連するナレッジと実体験を読み、読者の興味や悩みに合う切り口と書き出しを選ぶ。共感投稿やミニ診断では、必要に応じて `knowledge/customer-pain-map.md` の生活場面・悩みの仮説と関連投稿テーマIDを参照する。`posts/post-history.md` で公開状況を確認し、未公開の投稿を公開済みとして扱わない。同じ内容の繰り返しを避け、前の投稿の実測データや本人の感想があれば活用する。横展開では関連IDを使い、一つの制作物から体験、共感、制作方法、実践記録、改善、需要検証へつなげる。既存の制作物の活用を優先する。
 3. 投稿担当の指示と文体ルールに沿って、自然な50代女性の口調で書く。
 4. 読者目線担当の観点で見直し、公開前チェックリストに基づいて修正する。
 5. 本人がコピーして使える完成文を提示する。
