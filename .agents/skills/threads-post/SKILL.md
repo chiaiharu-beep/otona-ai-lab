@@ -40,6 +40,7 @@ description: "Threadsの投稿企画、投稿文作成、書き直し、過去�
 - [`posts/topic-clusters.md`](../../../posts/topic-clusters.md)と[`posts/publishing-sequences.md`](../../../posts/publishing-sequences.md)（シリーズ・連続投稿）
 - [`posts/post-history.md`](../../../posts/post-history.md)
 - [`posts/post-examples.md`](../../../posts/post-examples.md)
+- [`posts/awareness-post-examples.md`](../../../posts/awareness-post-examples.md)（認知投稿の作成に必要な場合）
 - [`posts/post-templates.md`](../../../posts/post-templates.md)
 - [`posts/successful-posts.md`](../../../posts/successful-posts.md)
 
@@ -53,6 +54,8 @@ description: "Threadsの投稿企画、投稿文作成、書き直し、過去�
 2. 関連するナレッジと実体験を読み、読者の興味や悩みに合う切り口と書き出しを選ぶ。共感投稿やミニ診断では、必要に応じて `knowledge/customer-pain-map.md` の生活場面・悩みの仮説と関連投稿テーマIDを参照する。`posts/post-history.md` で公開状況を確認し、未公開の投稿を公開済みとして扱わない。同じ内容の繰り返しを避け、前の投稿の実測データや本人の感想があれば活用する。横展開では関連IDを使い、一つの制作物から体験、共感、制作方法、実践記録、改善、需要検証へつなげる。既存の制作物の活用を優先する。
 
    企画や書き出しを考える際は、必要に応じて `knowledge/ras-keywords.md` を参照し、投稿テーマIDと顧客心理IDに関連する語を優先する。読者の生活場面・興味・本音に合わせて必要な言葉だけを選び、同じ書き出しの繰り返しを避ける。本人の実体験と読者心理の仮説を区別し、投稿結果をもとに言葉を見直す。
+
+   認知投稿では必要に応じて、認知投稿見本集から目的とテーマに合う見本を選び、構成・口調・読者に届ける価値を参考に、新しい投稿を作る。本人の修正指示と確認済みの実体験を優先する。未公開の見本は下書きとして参照し、見本の改善には実際の投稿結果を使う。
 3. 投稿担当の指示と文体ルールに沿って、自然な50代女性の口調で書く。
 4. 読者目線担当の観点で見直し、公開前チェックリストに基づいて修正する。
 5. 本人がコピーして使える完成文を提示する。
