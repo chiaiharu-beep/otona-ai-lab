@@ -36,6 +36,7 @@ description: "Threadsの投稿企画、投稿文作成、書き直し、過去�
 - [`rules/feedback-log.md`](../../../rules/feedback-log.md)
 - [`posts/post-ideas.md`](../../../posts/post-ideas.md)
 - [`posts/topic-map.md`](../../../posts/topic-map.md)
+- [`posts/post-purpose-map.md`](../../../posts/post-purpose-map.md)（投稿目的を選ぶとき）
 - [`posts/topic-clusters.md`](../../../posts/topic-clusters.md)と[`posts/publishing-sequences.md`](../../../posts/publishing-sequences.md)（シリーズ・連続投稿）
 - [`posts/post-history.md`](../../../posts/post-history.md)
 - [`posts/post-examples.md`](../../../posts/post-examples.md)
@@ -47,6 +48,8 @@ description: "Threadsの投稿企画、投稿文作成、書き直し、過去�
 ## 作業手順
 
 1. 投稿テーマと目的を確認する。管理IDが指定されたら `posts/topic-map.md` の該当企画を参照する。テーマもIDも未指定なら、`knowledge/content-pillars.md` の初期投稿配分を参考に、テーママップから候補を選ぶ。目的が未指定ならテーマに合う目的を示し、投稿数が未指定なら1案を作る。シリーズ・連続投稿では上記の2ファイルを参照し、投稿順が指定されたら該当する投稿テーマIDと顧客心理IDを確認する。
+
+   必要に応じて投稿目的マップを参照し、投稿ごとの主目的を一つ決める。認知は気軽に楽しめる体験、教育・実践は一つの実践や制作工程、信頼は本人の確認済みの実体験を軸にする。需要検証では無料体験への反応と購入意向を分ける。
 2. 関連するナレッジと実体験を読み、読者の興味や悩みに合う切り口と書き出しを選ぶ。共感投稿やミニ診断では、必要に応じて `knowledge/customer-pain-map.md` の生活場面・悩みの仮説と関連投稿テーマIDを参照する。`posts/post-history.md` で公開状況を確認し、未公開の投稿を公開済みとして扱わない。同じ内容の繰り返しを避け、前の投稿の実測データや本人の感想があれば活用する。横展開では関連IDを使い、一つの制作物から体験、共感、制作方法、実践記録、改善、需要検証へつなげる。既存の制作物の活用を優先する。
 
    企画や書き出しを考える際は、必要に応じて `knowledge/ras-keywords.md` を参照し、投稿テーマIDと顧客心理IDに関連する語を優先する。読者の生活場面・興味・本音に合わせて必要な言葉だけを選び、同じ書き出しの繰り返しを避ける。本人の実体験と読者心理の仮説を区別し、投稿結果をもとに言葉を見直す。

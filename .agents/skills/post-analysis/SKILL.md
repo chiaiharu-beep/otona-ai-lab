@@ -24,6 +24,7 @@ description: "Threadsやnoteの反応データを分析し、投稿の改善、�
 - [`knowledge/concept.md`](../../../knowledge/concept.md)
 - [`knowledge/customer-needs.md`](../../../knowledge/customer-needs.md)
 - [`rules/content-criteria.md`](../../../rules/content-criteria.md)
+- [`posts/post-purpose-map.md`](../../../posts/post-purpose-map.md)（投稿目的別の評価指標）
 - [`posts/post-history.md`](../../../posts/post-history.md)
 - [`analysis/`](../../../analysis/)
 
@@ -31,8 +32,8 @@ description: "Threadsやnoteの反応データを分析し、投稿の改善、�
 
 ## 作業手順
 
-1. 本人が提供した実測データを整理し、未提供の数値を「未取得」とする。商品需要を検証する投稿では、[商品につながる投稿テーマ](../../../products/product-theme-map.md)と[商品需要の検証記録](../../../analysis/product-validation.md)を参照し、無料体験への反応・購入意向・販売実績を分けて扱う。
-2. 投稿目的、テーマ、書き出しを確認し、実測値やコメントから良かった点を整理する。
+1. 投稿の主目的、テーマ、書き出しを確認し、投稿目的マップから評価指標を選ぶ。
+2. 本人が提供した実測値やコメントから良かった点を整理する。取得できない値は「未取得」、計測してゼロだった値は「0」と記録する。比較時は確認日と公開からの経過時間を添える。実践意向と実際の実践報告を分ける。商品需要を検証する投稿では、[商品につながる投稿テーマ](../../../products/product-theme-map.md)と[商品需要の検証記録](../../../analysis/product-validation.md)を参照し、無料体験への反応・購入意向・販売実績を分けて扱う。
 3. 反応につながった可能性がある要因を仮説として示し、改善点を整理する。
 4. 横展開できる投稿ネタを3案出し、次に検証することを決める。
 
@@ -48,4 +49,4 @@ description: "Threadsやnoteの反応データを分析し、投稿の改善、�
 
 ## 注意事項
 
-表示回数に加え、共感、読者との交流、投稿目的との一致を評価する。少数のデータから傾向を断定せず、実測と仮説を区別する。本人から記録を依頼された場合は、`posts/post-history.md` または `analysis/` 内の適切なファイルに保存する。
+表示回数やいいね数に加え、共感、読者との交流、投稿目的に合う反応を評価する。少数のデータから傾向を断定せず、実測と仮説を区別する。本人から記録を依頼された場合は、`posts/post-history.md` または `analysis/` 内の適切なファイルに保存する。
