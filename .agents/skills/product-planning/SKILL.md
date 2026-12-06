@@ -26,6 +26,7 @@ Androidスマホで小さな成功体験を得られる商品案と、制作前�
 - [`knowledge/concept.md`](../../../knowledge/concept.md)
 - [`knowledge/persona.md`](../../../knowledge/persona.md)
 - [`knowledge/customer-needs.md`](../../../knowledge/customer-needs.md)
+- [`knowledge/customer-pain-map.md`](../../../knowledge/customer-pain-map.md)（必要に応じて）
 - [`knowledge/brand-promise.md`](../../../knowledge/brand-promise.md)
 - [`knowledge/personal-story.md`](../../../knowledge/personal-story.md)
 - [`knowledge/ai-projects.md`](../../../knowledge/ai-projects.md)
@@ -37,7 +38,7 @@ Androidスマホで小さな成功体験を得られる商品案と、制作前�
 
 ## 作業手順
 
-1. 読者の悩みや興味を一つ選び、利用前の状態と利用後に目指す状態を決める。
+1. 読者の悩みや興味を一つ選び、利用前の状態と利用後に目指す状態を決める。必要に応じて `knowledge/customer-pain-map.md` で生活場面と欲求の仮説を確認し、需要を検証する観点を選ぶ。
 2. 提供内容を必要最小限に絞り、商品名、構成、仮価格、特典、差別化を考える。
 3. Androidスマホの初心者が実践できるかを確かめ、読者目線担当の指示に沿って見直す。
 4. 制作前に需要を検証する方法を提案する。
